@@ -1,7 +1,19 @@
-# IntervAI — Collaborative Coding & AI-Assisted Technical Interview Platform
+# IntervAI · Collaborative technical interviews
 
-> **NIE Information Science & Engineering — Major Project (Batch B-2)**  
-> An enterprise-grade, end-to-end technical interview platform combining real-time collaborative coding, authoritative Judge0 code execution, Gemini-powered AI evaluation, CV & browser proctoring, WebRTC dual-camera verification, system design whiteboard, and automated reporting.
+[![Client build](https://github.com/Rishav1904/IntervAI/actions/workflows/project-checks.yml/badge.svg)](https://github.com/Rishav1904/IntervAI/actions/workflows/project-checks.yml)
+
+Interviewers and candidates share an editor, run code against test cases and review results in one room. The server checks submissions against hidden cases using Judge0.
+
+[Open the hosted demo](https://intervai-51bp.onrender.com) · **NIE Information Science & Engineering · Major Project B-2**
+
+```mermaid
+flowchart TD
+  A["Candidate and interviewer"] <-->|"Live edits"| B["React client"]
+  B <-->|"Socket.IO and REST"| C["Express server"]
+  C -->|"Run and submit"| D["Judge0"]
+  C -->|"Store interview records"| E[("MongoDB")]
+  C -->|"Request evaluation"| F["AI monitoring service"]
+```
 
 ---
 
